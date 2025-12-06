@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дидахмет Әшімханұлы — Ресми сайт</title>
+
+<style>
+/* ---- CSS (сенің main.css толық осында) ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(15px);
+    padding: 22px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 2px solid #c9a227;
+}
+.logo {
+    font-size: 36px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #ffd700, #c9a227, #b8860b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+nav ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 600;
+    position: relative;
+}
+nav a:hover { color: #ffd700; }
+
+/* ---- HERO ---- */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.9)),
+                url(https://aqiqat.kazgazeta.kz/media/2025/07/02/5ffb4e2df2faeaab102307f9_dsc06124.jpg) center top / cover no-repeat;
+    position: relative;
+}
+.hero-content h1 {
+    font-size: 74px;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffd700, #c9a227, #b8860b, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+    font-size: 26px;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 18px 50px;
+    background: linear-gradient(45deg, #c9a227, #b8860b);
+    color: #000;
+    font-weight: 700;
+    border-radius: 50px;
+}
+
+/* ---- SECTIONS ---- */
+section {
+    padding: 120px 0;
+}
+h2 {
+    text-align: center;
+    font-size: 52px;
+    margin-bottom: 70px;
+    background: linear-gradient(90deg, #c9a227, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ---- BIO ---- */
+.bio-intro {
+    max-width: 1000px;
+    margin: 0 auto 100px;
+    font-size: 22px;
+    text-align: center;
+    padding: 40px;
+    background: rgba(201,162,39,0.05);
+    border-radius: 24px;
+}
+
+/* ---- TIMELINE ---- */
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background: #c9a227;
+}
+.timeline-item {
+    margin: 60px 0;
+    width: 50%;
+    position: relative;
+}
+.timeline-item:nth-child(odd) { left: 0; padding-right: 70px; text-align: right; }
+.timeline-item:nth-child(even) { left: 50%; padding-left: 70px; }
+.timeline-content {
+    background: rgba(20,20,20,0.9);
+    padding: 30px 40px;
+    border-radius: 16px;
+    border: 1px solid rgba(201,162,39,0.3);
+}
+.timeline-year {
+    font-size: 30px;
+    color: #c9a227;
+    margin-bottom: 10px;
+}
+
+/* ---- BOOKS ---- */
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 50px;
+    padding: 0 40px;
+}
+.book-card {
+    perspective: 1500px;
+}
+.book-inner {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    transition: 1s;
+    transform-style: preserve-3d;
+}
+.book-card:hover .book-inner {
+    transform: rotateY(180deg);
+}
+.book-front, .book-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    backface-visibility: hidden;
+    overflow: hidden;
+}
+.book-front {
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+.book-front img {
+    width: 85%;
+    border-radius: 10px;
+}
+.book-back {
+    background: #151515;
+    padding: 40px;
+    transform: rotateY(180deg);
+}
+
+/* ---- FOOTER ---- */
+footer {
+    padding: 150px 70px;
+    background: #000;
+    text-align: center;
+}
+footer h3 {
+    font-size: 50px;
+    background: linear-gradient(90deg,#c9a227,#ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">ДИДАХМЕТ ӘШІМХАНҰЛЫ</div>
+
+    <nav>
+        <ul>
+            <li><a href="#hero">Басты</a></li>
+            <li><a href="#bio">Өмірбаяны</a></li>
+            <li><a href="#works">Шығармалары</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+    <div class="hero-content">
+        <h1>Дидахмет Әшімханұлы</h1>
+        <p>Қазақ әдебиетінің көрнекті жазушысы, тарих пен адам болмысын терең ашқан қаламгер.</p>
+        <a href="#bio" class="btn">Өмірбаяны</a>
+    </div>
+</section>
+
+
+
+<!-- ================= BIO ================= -->
+<section id="bio">
+    <h2>Өмірбаяны</h2>
+
+    <div class="bio-intro">
+        Дидахмет Әшімханұлы 1950 жылы 10 маусымда Шығыс Қазақстан облысы Катонқарағай ауданы Жаңаүлгі ауылында дүниеге келген.
+    </div>
+
+    <h2 style="margin-top:80px;">Өмір жолы • Хронология</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item"><div class="timeline-content">
+            <div class="timeline-year">1950</div>
+            <p>Дидахмет Әшімханұлы 1950 жылы дүниеге келді.</p>
+        </div></div>
+
+        <div class="timeline-item"><div class="timeline-content">
+            <div class="timeline-year">1969–1971</div>
+            <p>Совет армиясы қатарында қызмет етті.</p>
+        </div></div>
+
+        <div class="timeline-item"><div class="timeline-content">
+            <div class="timeline-year">1972–1978</div>
+            <p>ҚазМУ журналистика факультетінде оқыды.</p>
+        </div></div>
+
+        <div class="timeline-item"><div class="timeline-content">
+            <div class="timeline-year">1981</div>
+            <p>«Аққабаның толқыны» жинағы шықты.</p>
+        </div></div>
+
+        <div class="timeline-item"><div class="timeline-content">
+            <div class="timeline-year">1987</div>
+            <p>«Он бірінші күз» жарық көрді.</p>
+        </div></div>
+
+        <div class="timeline-item"><div class="timeline-content">
+            <div class="timeline-year">2015</div>
+            <p>23 мамыр – Алматы қаласында дүниеден озды.</p>
+        </div></div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= WORKS ================= -->
+<section id="works">
+    <h2>Шығармалары</h2>
+
+    <div class="books-grid">
+
+        <div class="book-card">
+            <div class="book-inner">
+                <div class="book-front">
+                    <img src="https://didahmet.kz/wp-content/uploads/2022/10/study.png">
+                    <h3>Аласапыран</h3>
+                </div>
+                <div class="book-back">
+                    <p>Екі томдық тарихи роман.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <div class="book-inner">
+                <div class="book-front">
+                    <img src="https://didahmet.kz/wp-content/uploads/2022/10/study.png">
+                    <h3>Он бірінші күз</h3>
+                </div>
+                <div class="book-back">
+                    <p>Психологиялық прозаның үздік үлгісі.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="book-card">
+            <div class="book-inner">
+                <div class="book-front">
+                    <img src="img/books/chingis-han.jpg">
+                    <h3>Шыңғыс хан</h3>
+                </div>
+                <div class="book-back">
+                    <p>Төрт кітаптан тұратын эпопея.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<footer>
+    <h3>Дидахмет Әшімханұлы</h3>
+    <p>1950 – 2015</p>
+</footer>
+
+</body>
+</html>
